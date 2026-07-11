@@ -1,0 +1,11 @@
+# 敏感文件
+.env
+openclaw-config/
+openclaw-workspace/
+openclaw-secrets/
+
+# 系统文件
+.DS_Store
+*.swp
+*.swo
+*~
